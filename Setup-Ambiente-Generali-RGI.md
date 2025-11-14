@@ -68,7 +68,7 @@ Per poter utilizzare **pt-insurance**, è necessario seguire questi passaggi:
 
 4. **Effettuare il login** con il comando:
    ```bash
-   az-login
+   az login
    ```
    - Se è il **primo accesso**, selezionare **"account aziendale o dell'istituto d'istruzione"**.
    - Inserire le credenziali aziendali che **iniziano con `a-e3...`** e salvarle.
