@@ -51,7 +51,7 @@
 </settings>
 ```
 
-## Avvio di pt-insurance e login ACR
+## Login ACR
 
 Per poter utilizzare **pt-insurance**, è necessario seguire questi passaggi:
 
