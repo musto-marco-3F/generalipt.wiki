@@ -64,7 +64,7 @@ Per poter utilizzare **pt-insurance**, è necessario seguire questi passaggi:
      C:\RGI\generali\pt\
      ```
 
-3. **Accedere alla cartella `acr-login`** percorso C:\RGI\generali\pt\acr-login e aprire la Bash.
+3. **Accedere alla cartella `acr-login`(percorso C:\RGI\generali\pt\acr-login)** e aprire la Bash.
 
 4. **Effettuare il login** con il comando:
    ```bash
