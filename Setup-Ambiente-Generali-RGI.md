@@ -105,5 +105,3 @@ Per poter lavorare correttamente con **iiab-pt-portal**, è necessario seguire q
    ```bash
    npx vsts-npm-auth -F -C .npmrc
    ```
-
-Questo comando genera il token di accesso e aggiorna il file `.npmrc` in modo che npm possa installare e pubblicare pacchetti dal registry privato senza richiedere ulteriori login.
