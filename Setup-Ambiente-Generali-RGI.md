@@ -93,7 +93,7 @@ Per poter utilizzare **pt-insurance**, è necessario seguire questi passaggi:
 Per poter lavorare correttamente con **iiab-pt-portal**, è necessario seguire questi passaggi:
 
 1. **Scaricare il file `.npmrc`** dal repository GitHub:  
-   [https://github.com/musto-marco-3F/generalipt/tree/main/iiab-pt-portal](https://github.com/musto-marco-3F/generalipt/tree/main/iiab-pt-portal)
+   [Link alla file `.npmrc`](https://github.com/musto-marco-3F/generalipt/tree/main/iiab-pt-portal)
 
 2. **Inserire il file `.npmrc`** nella cartella del progetto corrispondente:  
    ```
