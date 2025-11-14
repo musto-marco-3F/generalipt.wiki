@@ -84,3 +84,25 @@ Per poter utilizzare **pt-insurance**, è necessario seguire questi passaggi:
    ```bash
    ./acr-login.bat
    ```
+
+---
+
+
+## 7. Configurazione npm per iiab-pt-portal
+
+Per poter lavorare correttamente con **iiab-pt-portal**, è necessario seguire questi passaggi:
+
+1. **Scaricare il file `.npmrc`** dal repository GitHub:  
+   [https://github.com/musto-marco-3F/generalipt/tree/main/iiab-pt-portal](https://github.com/musto-marco-3F/generalipt/tree/main/iiab-pt-portal)
+
+2. **Inserire il file `.npmrc`** nella cartella del progetto corrispondente:  
+   ```
+   C:\RGI\generali\pt\iiab-pt-portal\passportal-client\src\main\angular
+   ```
+
+3. **Accedere alla cartella** in cui è stato inserito `.npmrc` e lanciare il comando per autenticarsi ai registry npm privati di Azure DevOps:
+   ```bash
+   npx vsts-npm-auth -F -C .npmrc
+   ```
+
+Questo comando genera il token di accesso e aggiorna il file `.npmrc` in modo che npm possa installare e pubblicare pacchetti dal registry privato senza richiedere ulteriori login.
