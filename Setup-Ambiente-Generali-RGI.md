@@ -94,7 +94,7 @@ Per poter lavorare correttamente con **iiab-pt-portal**, è necessario seguire q
 
 1. **Scaricare il file `.npmrc`** dal repository GitHub:  
    
-[Link al file `.npmrc`](https://github.com/musto-marco-3F/generalipt/tree/main/iiab-pt-portal)
+    [Link al file `.npmrc`](https://github.com/musto-marco-3F/generalipt/tree/main/iiab-pt-portal)
 
 2. **Inserire il file `.npmrc`** nella cartella del progetto corrispondente:  
    ```
