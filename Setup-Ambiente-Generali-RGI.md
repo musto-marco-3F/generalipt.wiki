@@ -50,3 +50,34 @@
   </servers>
 </settings>
 ```
+
+## Avvio di pt-insurance e login ACR
+
+Per poter utilizzare **pt-insurance**, è necessario seguire questi passaggi:
+
+1. **Avviare Docker** sul proprio computer.
+
+2. **Scaricare la cartella `acr-login`** presente nel progetto:
+   - [Link alla cartella `acr-login`](/percorso/del/progetto/acr-login)
+   - Copiare la cartella scaricata nella path seguente:
+     ```
+     C:\RGI\generali\pt\
+     ```
+
+3. **Accedere alla cartella `acr-login`** e aprire la Bash.
+
+4. **Effettuare il login** con il comando:
+   ```bash
+   az-login
+   ```
+   - Se è il **primo accesso**, selezionare **"account aziendale o dell'istituto d'istruzione"**.
+   - Inserire le credenziali aziendali che **iniziano con `a-e3...`** e salvarle.
+
+5. **Selezionare la Subscription UAT**:
+   - La subscription si riconosce perché contiene la scritta **uat** nel nome.
+   - Di solito si trova in **quarta posizione** nell’elenco delle subscription.
+
+6. **Lanciare il comando per il login ACR**:
+   ```bash
+   ./acr-login.bat
+   ```
