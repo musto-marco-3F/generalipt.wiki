@@ -58,7 +58,7 @@ Per poter utilizzare **pt-insurance**, è necessario seguire questi passaggi:
 1. **Avviare Docker** sul proprio computer.
 
 2. **Scaricare la cartella `acr-login`** presente nel progetto:
-   - [Link alla cartella `acr-login`](/percorso/del/progetto/acr-login)
+   - [Link alla cartella `acr-login`](https://github.com/musto-marco-3F/generalipt/tree/main/acr-login)
    - Copiare la cartella scaricata nella path seguente:
      ```
      C:\RGI\generali\pt\
