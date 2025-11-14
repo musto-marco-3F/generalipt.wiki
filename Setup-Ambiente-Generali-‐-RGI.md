@@ -1,11 +1,11 @@
 # Setup Ambiente – Guida Wiki
 
-****Prima di iniziare la configurazione, è necessario scaricare tutti i file e i manuali dai seguenti link del progetto:
+**Prima di iniziare la configurazione, è necessario scaricare tutti i file e i manuali dai seguenti link del progetto:**
 
 - [Guide](https://github.com/musto-marco-3F/generalipt/tree/main/guide)
 - [Strumenti essenziali](https://github.com/musto-marco-3F/generalipt/tree/main/strumenti%20essenziali)
 
-****Questi contengono tutto il materiale necessario per completare correttamente l’installazione e la preparazione dell’ambiente.
+**Questi contengono tutto il materiale necessario per completare correttamente l’installazione e la preparazione dell’ambiente.**
 
 ## 1. Installazioni preliminari
 - Node.js: `v14.21.3`
