@@ -6,6 +6,9 @@
 | DEV2     | TEST2   | SIT     |
 | DEV3     | TEST3   | -       |
 
+### Calendario rilasci
+* Lunedì SIT
+* Martedì UAT 
 
 ***
 
@@ -24,12 +27,12 @@
 * USER: developerswrite_dev1
 * PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
 ### DATABASE DEV2
-* URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
-* USER: developerswrite_dev1
+* URL: jdbc:postgresql://psqliabgptsitpass001.postgres.database.azure.com:5432/passinsurance-dev2/
+* USER: developerswrite_dev2
 * PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
 ### DATABASE DEV3
-* URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
-* USER: developerswrite_dev1
+* URL: jdbc:postgresql://ppsqliabgpttestpass001.postgres.database.azure.com:5432/passinsurance-dev3/
+* USER: developerswrite_dev3
 * PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
 
 ***
