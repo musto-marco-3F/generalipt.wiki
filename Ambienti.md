@@ -29,7 +29,6 @@
 * PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
 
 ## AMBIENTI TEST
-## AMBIENTI SVILUPPO
 | TEST1| TEST2 | TEST3 |
 | -------- | ----    | ------- |
 |[Portal](https://b2bportal.test1-pt.iiab.generali.com/#!/login) | [Portal](https://b2bportal.test2-pt.iiab.generali.com/#!/login) | [Portal](https://b2bportal.test3-pt.iiab.generali.com/#!/login)
