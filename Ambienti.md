@@ -1,6 +1,6 @@
 # Struttura Ambienti
 
-| [SVILUPPO](https://github.com/musto-marco-3F/generalipt/wiki/Ambienti#ambienti-sviluppo) | [TEST]((https://github.com/musto-marco-3F/generalipt/wiki/Ambienti#ambienti-test))    | [CLIENTE]((https://github.com/musto-marco-3F/generalipt/wiki/Ambienti#ambienti-cliente) |
+| [SVILUPPO](https://github.com/musto-marco-3F/generalipt/wiki/Ambienti#ambienti-sviluppo) | [TEST](https://github.com/musto-marco-3F/generalipt/wiki/Ambienti#ambienti-test) | [CLIENTE](https://github.com/musto-marco-3F/generalipt/wiki/Ambienti#ambienti-cliente) |
 | -------- | ----    | ------- |
 | DEV1     | TEST1   | UAT     |
 | DEV2     | TEST2   | SIT     |
