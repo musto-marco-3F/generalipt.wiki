@@ -15,16 +15,15 @@
 |[Portal](https://b2bportal.dev1-pt.iiab.generali.com/#!/login) | [Portal](https://b2bportal.dev2-pt.iiab.generali.com/#!/login) | [Portal](https://b2bportal.dev3-pt.iiab.generali.com/#!/login)
 [PI](https://insurance.dev1-pt.iiab.generali.com/) | [PI](https://insurance.dev2-pt.iiab.generali.com/) | [PI](https://insurance.dev3-pt.iiab.generali.com/)
 
-## DATABASE SVILUPPO
-### DEV1:
+### DATABASE DEV1
 * URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
 * USER: developerswrite_dev1
 * PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
-### DEV2:
+### DATABASE DEV2
 * URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
 * USER: developerswrite_dev1
 * PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
-### DEV3:
+### DATABASE DEV3
 * URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
 * USER: developerswrite_dev1
 * PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
