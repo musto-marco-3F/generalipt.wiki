@@ -32,6 +32,8 @@
 * USER: developerswrite_dev1
 * PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
 
+***
+
 ## AMBIENTI TEST
 | TEST1| TEST2 | TEST3 |
 | -------- | ----    | ------- |
@@ -55,26 +57,27 @@
 * USER: developerswrite_dev1
 * PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
 
+***
+
 ## AMBIENTI CLIENTE
 | UAT | SIT |
 | -------- | ---- |
 |[Portal](-) | [Portal](-) |
 [Pass Insurance](-) | [Pass Insurance](-) |
 
-### Utenti Test
+### Utenti UAT
 * user_test_sgue - PgAA_p4rH!
 * user_test_gpt - PgAA_p4rH!
 
-### DATABASE TEST1
-* URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
-* USER: developerswrite_dev1
-* PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
-### DATABASE TEST2
-* URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
-* USER: developerswrite_dev1
-* PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
-### DATABASE TEST3
-* URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
-* USER: developerswrite_dev1
-* PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
+### Utenti SIT
+* user_test_sgue - PgAA_p4rH!
+* user_test_gpt - PgAA_p4rH!
 
+### DATABASE UAT
+* URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
+* USER: developerswrite_dev1
+* PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
+### DATABASE SIT
+* URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
+* USER: developerswrite_dev1
+* PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
