@@ -3,8 +3,7 @@
 * ### [Common Topics GPT](https://generali-iiab.atlassian.net/jira/software/c/projects/IIAB/boards/12)
 
 ## Repository
-* ### [Azure](https://dev.azure.com/GeneraliInsuranceInABox)
-* Accesso con e3
+* ### [Azure](https://dev.azure.com/GeneraliInsuranceInABox) - Accesso con e3
 
 ## VPN
 * ### [Generali](https://ra.generali.com/logon/LogonPoint/tmindex.html) - Accesso con e3
