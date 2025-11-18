@@ -13,7 +13,11 @@
 | DEV1 | DEV2 | DEV3 |
 | -------- | ----    | ------- |
 |[Portal](https://b2bportal.dev1-pt.iiab.generali.com/#!/login) | [Portal](https://b2bportal.dev2-pt.iiab.generali.com/#!/login) | [Portal](https://b2bportal.dev3-pt.iiab.generali.com/#!/login)
-[PI](https://insurance.dev1-pt.iiab.generali.com/) | [PI](https://insurance.dev2-pt.iiab.generali.com/) | [PI](https://insurance.dev3-pt.iiab.generali.com/)
+[Pass Insurance](https://insurance.dev1-pt.iiab.generali.com/) | [Pass Insurance](https://insurance.dev2-pt.iiab.generali.com/) | [Pass Insurance](https://insurance.dev3-pt.iiab.generali.com/)
+
+### Utenti Dev
+* user_test_sgue - PgAA_p4rH!
+* user_test_gpt - PgAA_p4rH!
 
 ### DATABASE DEV1
 * URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
@@ -32,7 +36,11 @@
 | TEST1| TEST2 | TEST3 |
 | -------- | ----    | ------- |
 |[Portal](https://b2bportal.test1-pt.iiab.generali.com/#!/login) | [Portal](https://b2bportal.test2-pt.iiab.generali.com/#!/login) | [Portal](https://b2bportal.test3-pt.iiab.generali.com/#!/login)
-[PI](https://insurance.test1-pt.iiab.generali.com/) | [PI](https://insurance.test2-pt.iiab.generali.com/) | [PI](https://insurance.test3-pt.iiab.generali.com/)
+[Pass Insurance](https://insurance.test1-pt.iiab.generali.com/) | [Pass Insurance](https://insurance.test2-pt.iiab.generali.com/) | [Pass Insurance](https://insurance.test3-pt.iiab.generali.com/)
+
+### Utenti Test
+* user_test_sgue - PgAA_p4rH!
+* user_test_gpt - PgAA_p4rH!
 
 ### DATABASE TEST1
 * URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
@@ -46,3 +54,27 @@
 * URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
 * USER: developerswrite_dev1
 * PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
+
+## AMBIENTI CLIENTE
+| UAT | SIT |
+| -------- | ---- |
+|[Portal](-) | [Portal](-) |
+[Pass Insurance](-) | [Pass Insurance](-) |
+
+### Utenti Test
+* user_test_sgue - PgAA_p4rH!
+* user_test_gpt - PgAA_p4rH!
+
+### DATABASE TEST1
+* URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
+* USER: developerswrite_dev1
+* PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
+### DATABASE TEST2
+* URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
+* USER: developerswrite_dev1
+* PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
+### DATABASE TEST3
+* URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
+* USER: developerswrite_dev1
+* PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
+
