@@ -17,7 +17,7 @@
 | -------- | ----    | ------- |
 |[Portal](https://b2bportal.dev1-pt.iiab.generali.com/#!/login) | [Portal](https://b2bportal.dev2-pt.iiab.generali.com/#!/login) | [Portal](https://b2bportal.dev3-pt.iiab.generali.com/#!/login)
 [Pass Insurance](https://insurance.dev1-pt.iiab.generali.com/) | [Pass Insurance](https://insurance.dev2-pt.iiab.generali.com/) | [Pass Insurance](https://insurance.dev3-pt.iiab.generali.com/)|
-|[CASI TEST](https://github.com/musto-marco-3F/generalipt/wiki/Casi-Test-Dev#dev1)|-|-|
+|[CASI TEST](https://github.com/musto-marco-3F/generalipt/wiki/Casi-Test-Dev#dev1)|[CASI TEST](https://github.com/musto-marco-3F/generalipt/wiki/Casi-Test-Dev#dev2)|[CASI TEST](https://github.com/musto-marco-3F/generalipt/wiki/Casi-Test-Dev#dev3)|
 
 ### Utenti Dev
 * user_test_sgue - PgAA_p4rH!
