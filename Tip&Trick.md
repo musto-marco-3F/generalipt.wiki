@@ -26,18 +26,14 @@ Built Angular Package
 
 - to:   C:\rgi\projects\GENERALI\iiab-gel-por-angular-lib\dist\rgi\iiab-portal-ext
 
-Build at: 2025-11-20T14:31:46.787Z - Time: 132392ms
-
-Compilation complete. Watching for file changes...
-
 ### pt-portal:
 
 * delete node_modules and package-lock.json
-* ensure you are using version 202504.12.7 for rgi/anag
+* ensure you are using nedeed version for rgi/anag
 * run under the root folder : mvn clean install -U -P azureRepo --settings C:\Users\oussema.jebali\.m2\settings-azure.xml , the path for settings-azure and the file it self depends on how you added your xml maven configuration
 * after successful build go to path passportal-client/src/main/angular , run : npm link npm link @generaligroup/iiab-portal-ext
 * then start your pt-portal project 
 * that will make you linked the iiab-gel-por-anuglar-lib and pt-portal locally so you can test your changes  
------------------------------------------------------------------------
+
 
  
