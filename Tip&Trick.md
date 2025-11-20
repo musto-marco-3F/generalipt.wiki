@@ -36,4 +36,3 @@ Built Angular Package
 * that will make you linked the iiab-gel-por-anuglar-lib and pt-portal locally so you can test your changes  
 
 
- 
