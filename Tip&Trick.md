@@ -13,3 +13,22 @@
 
 
 ## * mvn clean install -U -P developer-env -s [PATH]/.m2/settings-azure.xml -DskipTests
+
+## Istallazione PORTAL-EXT 
+in iiab-gel-por-anuglar-lib : 
+-delete node_modules and package-lock.json
+run npm i -f 
+then npm run build-watch
+until it says  somethinf like this : 
+Built Angular Package
+
+- from: C:\rgi\projects\GENERALI\iiab-gel-por-angular-lib\projects\rgi\iiab-portal-ext
+
+- to:   C:\rgi\projects\GENERALI\iiab-gel-por-angular-lib\dist\rgi\iiab-portal-ext
+
+Build at: 2025-11-20T14:31:46.787Z - Time: 132392ms
+
+Compilation complete. Watching for file changes...
+-----------------------------------------------------------------------
+
+ 
