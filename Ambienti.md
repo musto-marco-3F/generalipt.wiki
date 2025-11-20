@@ -21,6 +21,10 @@
 ### Utenti Dev
 * user_test_sgue - PgAA_p4rH!
 * user_test_gpt - PgAA_p4rH!
+* user_test_conf - PgAA_p4rH!
+* user_test_acn - PgAA_p4rH!
+
+
 
 ### DATABASE DEV1
 * URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1/
