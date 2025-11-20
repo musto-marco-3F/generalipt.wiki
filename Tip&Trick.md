@@ -1,4 +1,5 @@
-## * docker network create gel-net
+## Errore creazione immagine Docker gel.net
+* docker network create gel-net
 
 ## Errore portal-architect-cli  
 * npx portal-architect-cli install-legacy
