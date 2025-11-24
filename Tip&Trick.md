@@ -36,3 +36,14 @@ Built Angular Package
 * that will make you linked the iiab-gel-por-anuglar-lib and pt-portal locally so you can test your changes  
 
 
+## Errore npm run build e build-watch
+* fare i seguenti check e vedere se tutti danno un risultato di versione:
+* node -v
+* npm -v 
+* npm list -g --depth 0
+
+* se l ultimo comando non da una versione ma da un risultato tipo: " - " eseguire il seguente comando:
+* npm install -g @angular/cli@15
+
+
+
