@@ -3,6 +3,7 @@
 * Terminato il job, viene creata una pull request su iiab-{country}-db che fa partire la validazione script.
 * Dopo la validazione, approvare manualmente la pull request per completare l’attività (Approve + autocomplete)
 * Rilanciare il job buildDBM della country in modalità release.
+* Lanciare la pipeline Deploy to dev{target} facendo attenzione alle resources selezionate
 
 
 ### Caso completo – GEL + country
@@ -16,5 +17,6 @@ Una volta terminate queste pipeline, parte il job DBM a livello country.
 Terminato il job, viene creata una pull request su iiab-{country}-db che fa partire la validazione script.
 Dopo la validazione, approvare manualmente la pull request ( Approve + autocomplete)
 Lanciare il job buildDBM della country in modalità release.
+* Lanciare la pipeline Deploy to dev{target} facendo attenzione alle resources selezionate
 
 ----------------------------------------------------------------------------------
