@@ -2,7 +2,7 @@
 * docker network create gel-net
 
 ## Errore portal-architect-cli  
-disconnettersi da Citrix e rimanere in vpn RGI
+
 * npx portal-architect-cli install-legacy
 
 ## * npm install npm-run-all --save-dev
