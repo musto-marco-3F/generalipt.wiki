@@ -12,3 +12,10 @@ SELECT u.cname,
              AND pa.cattrname LIKE 'ETYPE'
              AND p.cvalore = u.etype
        )
+```
+
+
+### PISYSTEMPROPERTY
+
+```sql
+select * from pisystemproperties where cparametro like 'SpecialAcceptanceViewManagement';
