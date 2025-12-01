@@ -1,3 +1,5 @@
+## Istallazione Librerie Generiche
+
 1.  git clone del repo della card. Es. https://git.ad.rgigroup.com/easycards/angular-libs/motor-issue-card: 
 2. npm install (dopo la pull -r).
 Se il comando "npm install" non funziona, verificare di avere il file C:\\Users\[nome.cognome\].npmrc con le seguenti righe:
@@ -32,7 +34,7 @@ Dopo aver terminato i punti 1, 2 e 3 elencati sopra, lanciare
 
 
 ## Istallazione PORTAL-EXT 
-### iiab-gel-por-anuglar-lib : 
+### 1. iiab-gel-por-anuglar-lib : 
 -delete node_modules and package-lock.json
 run npm i -f 
 then npm run build-watch
@@ -43,7 +45,7 @@ Built Angular Package
 
 - to:   C:\rgi\projects\GENERALI\iiab-gel-por-angular-lib\dist\rgi\iiab-portal-ex
 
-### pt-portal:
+### 2. pt-portal:
 
 * delete node_modules and package-lock.json
 * ensure you are using nedeed version for rgi/anag
