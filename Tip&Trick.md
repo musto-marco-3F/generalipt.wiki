@@ -12,7 +12,8 @@
 * "start-dev-local-mm": "run-p watch:legacy serve-dev-local",
 * "serve-dev-local": "node --max_old_space_size=8192 ./node_modules/@angular/cli/bin/ng serve --proxy-config proxy.local.conf.js"
 
-## * mvn clean install -U -P developer-env -s [PATH]/.m2/settings-azure.xml -DskipTests
+## RUN COMMANDS
+* mvn clean install -U -P developer-env -s [PATH]/.m2/settings-azure.xml -DskipTests
 
 ## Errore npm run build e build-watch
 * fare i seguenti check e vedere se tutti danno un risultato di versione:
