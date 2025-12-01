@@ -29,3 +29,25 @@ Dopo aver terminato i punti 1, 2 e 3 elencati sopra, lanciare
 3. dentro dist/rgi/[nome_card] lanciare "npm link"
 4. Nella cartella client del portal (rmapassportal) sotto src/main/angular lanciare "npm link @rgi/[nome_card]" (assicurarsi che ci sia il collegamento su node_modules)
 5. "npm run start-local" stesso path del punto 4.
+
+
+## Istallazione PORTAL-EXT 
+### iiab-gel-por-anuglar-lib : 
+-delete node_modules and package-lock.json
+run npm i -f 
+then npm run build-watch
+until it says  somethinf like this : 
+Built Angular Package
+
+- from: C:\rgi\projects\GENERALI\iiab-gel-por-angular-lib\projects\rgi\iiab-portal-ext
+
+- to:   C:\rgi\projects\GENERALI\iiab-gel-por-angular-lib\dist\rgi\iiab-portal-ex
+
+### pt-portal:
+
+* delete node_modules and package-lock.json
+* ensure you are using nedeed version for rgi/anag
+* run under the root folder : mvn clean install -U -P azureRepo --settings C:\Users\oussema.jebali\.m2\settings-azure.xml , the path for settings-azure and the file it self depends on how you added your xml maven configuration
+* after successful build go to path passportal-client/src/main/angular , run : npm link npm link @generaligroup/iiab-portal-ext
+* then start your pt-portal project 
+* that will make you linked the iiab-gel-por-anuglar-lib and pt-portal locally so you can test your changes  
