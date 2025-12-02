@@ -24,5 +24,8 @@
 * se l ultimo comando non da una versione ma da un risultato tipo: " - " eseguire il seguente comando:
 * npm install -g @angular/cli@15
 
-
+## GEL- INSURANCE IN LOCALE
+* utilizzare la seguente configurazione
+* run : clean install
+* profiles : developer-env azureRepo localDocker
 
