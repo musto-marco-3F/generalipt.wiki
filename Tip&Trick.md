@@ -25,7 +25,7 @@
 * npm install -g @angular/cli@15
 
 ## GEL- INSURANCE IN LOCALE
-* utilizzare la seguente configurazione
+>  utilizzare la seguente configurazione
 * run : clean install
 * profiles : developer-env azureRepo localDocker
 
