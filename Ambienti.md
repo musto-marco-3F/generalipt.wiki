@@ -70,7 +70,7 @@
 ## AMBIENTI CLIENTE (DA CONFERMARE)
 | UAT | SIT |
 | -------- | ---- |
-|[Portal](-) | [Portal](-) |
+|[Portal](https://b2bportal.uat-pt.iiab.generali.com) | [Portal](-) |
 [Pass Insurance](-) | [Pass Insurance](-) |
 
 ### Utenti UAT
