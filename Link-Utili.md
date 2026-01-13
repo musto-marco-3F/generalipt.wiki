@@ -45,4 +45,4 @@
 ***
 
 ## Tutorial JUnit Test
-* ### [JUnit Wiki](https://git.ad.rgigroup.com/iiab/technical-documentation/-/wikis/development/junit) Accedi con VPN ZTNA RGI 
+* ### [JUnit Wiki](https://git.ad.rgigroup.com/iiab/technical-documentation/-/wikis/development/junit) (Accedi con VPN ZTNA RGI 
