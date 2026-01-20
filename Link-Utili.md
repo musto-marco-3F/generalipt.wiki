@@ -46,3 +46,6 @@
 
 ## Tutorial JUnit Test
 * ### [JUnit Wiki](https://git.ad.rgigroup.com/iiab/technical-documentation/-/wikis/development/junit) (Accedi con VPN ZTNA RGI)
+
+## Linee Guida GENERALI
+* ### [IIAB Development Standards](https://git.ad.rgigroup.com/iiab/development-guideline/-/blob/master/index.adoc)  (Accedi con VPN ZTNA RGI)
