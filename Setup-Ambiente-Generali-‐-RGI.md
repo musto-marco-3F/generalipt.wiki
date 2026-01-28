@@ -37,7 +37,7 @@
 
    - Cliccare su New Token  
    - Impostare validità annuale  
-   - Selezionare tutti i permessi Read & Write
+   - Selezionare SOLO i permessi Read & Write di ogni sezione
 
 ---
 
