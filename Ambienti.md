@@ -74,7 +74,8 @@
 [Pass Insurance](-) | [Pass Insurance](-) |
 
 ### Utenti UAT
-* UFOR290 - 5hwqnADA7AEy
+* UFOR290 - JXJrTxg47yMM
+* UFOR01 - VUMHdxEpF9Pe
 
 ### Utenti SIT
 * user_test_sgue - PgAA_p4rH!
