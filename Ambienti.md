@@ -81,11 +81,7 @@
 * user_test_sgue - PgAA_p4rH!
 * user_test_gpt - PgAA_p4rH!
 
-### DATABASE UAT
-* URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance-dev1
-* USER: developerswrite_dev1
-* PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
-### DATABASE SIT
-* URL: jdbc:postgresql://psqliabgptsitpass001.postgres.database.azure.com:5432/passinsurance-dev2
-* USER: developerswrite_dev2
-* PWD: QM81kAqw4E2d0HfFAj98hD3r2p0F9TSasewPkUmj
+
+> ⚠️ I puntamenti di **SIT** e **UAT** si recuperano da questo link:  
+> [Azure PostgreSQL Flexible Servers](https://portal.azure.com/#browse/Microsoft.DBforPostgreSQL%2FflexibleServers)
+
