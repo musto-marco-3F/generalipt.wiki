@@ -77,6 +77,11 @@
 * UFOR290 - JXJrTxg47yMM
 * UFOR01 - VUMHdxEpF9Pe
 
+### DATABASE UAT
+* URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance
+* USER: usrsZZ_T11_RLE_Cloud_AZURE_DeveloperIABGPT_nonprod
+* PWD: Si deve generare un token ad ogni accesso-> incolla nel cmd -> az account get-access-token --resource https://ossrdbms-aad.database.windows.net
+
 ### Utenti SIT
 * user_test_sgue - PgAA_p4rH!
 * user_test_gpt - PgAA_p4rH!
