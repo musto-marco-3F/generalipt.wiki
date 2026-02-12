@@ -49,3 +49,8 @@
 
 ## Linee Guida GENERALI
 * ### [IIAB Development Standards](https://git.ad.rgigroup.com/iiab/development-guideline/-/blob/master/index.adoc)  (Accedi con VPN ZTNA RGI)
+
+***
+
+## CREATE GITHUB USER
+* ### [Documento](https://3fedin-my.sharepoint.com/:w:/r/personal/marco_musto_etes_it/_layouts/15/Doc2.aspx?action=edit&sourcedoc=%7B31e5b574-3e8c-4b1d-a355-9f94aba4d4a4%7D&wdOrigin=TEAMS-MAGLEV.undefined_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1770893180048&web=1&ovuser=eea73e24-2cb4-4dd1-91fc-740fdf814d92%2CMario.Lettera%403fedin.it&clickparams=eyJBcHBOYW1lIjoiVGVhbXMtRGVza3RvcCIsIkFwcFZlcnNpb24iOiI0OS8yNjAxMTUxMTExNiIsIkhhc0ZlZGVyYXRlZFVzZXIiOmZhbHNlfQ%3D%3D)
