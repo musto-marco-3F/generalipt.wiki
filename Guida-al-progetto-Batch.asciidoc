@@ -1,0 +1,95 @@
+= Guida per avviare un batch
+
+== Prerequisiti
+
+1. Creare la seguente struttura di cartelle sul tuo PC:
+
+----
+C:\opt\project\generali\iiab\batch
+----
+
+2. Inserire nella cartella `batch`:
+   * Il file delle variabili d’ambiente del progetto: `collectionPT.env`
+   * I file `.txt` che il batch dovrà processare
+
+> ⚠️ Assicurati che i file di input siano compatibili con il batch che vuoi eseguire.
+---
+
+== Passo 1 – Preparare il progetto
+
+1. Eseguire il pull del progetto dal repository.
+2. Compilare ed installare il progetto localmente con Maven:
+
+----
+mvn clean install
+----
+
+3. Se compaiono errori:
+   * Pulire la cache di Maven (`.m2`)
+   * Risolvere eventuali problemi basandosi sui log del comando
+
+---
+
+== Passo 2 – Configurare il batch
+
+1. Aprire il file `collectionPT.env`.
+2. Se necessario modificare le variabili d'ambiente del db.
+3. Modificare la variabile `file_input` inserendo il nome del file `.txt` da processare:
+
+----
+file_input=myfile.txt
+----
+
+
+> ⚠️ Ogni batch processa il file specificato in questa variabile.
+
+---
+
+== Passo 3 – Aggiornare e lanciare il batch
+
+1. Verificare la versione corrente dell’immagine Docker nel `pom.xml`:
+
+----
+acriabgshprodcommon001.azurecr.io/generali/iiab/iiab-pt-pass-platform-batch-jib:<versione>
+----
+
+2. Lanciare il batch con il comando Docker:
+
+----
+docker run -p 8989:8989 \
+-v "C:/opt/project/generali/iiab/batch/":/opt \
+--user root \
+--env-file "C:/opt/project/generali/iiab/batch/collectionPT.env" \
+acriabgshprodcommon001.azurecr.io/generali/iiab/iiab-pt-pass-platform-batch-jib:1.17.8-SNAPSHOT \
+com.acn.iiab.pt.batch.meta04.task.Meta04Task
+----
+
+> ⚠️ Cambiare `Meta04Task` con il task che vuoi eseguire e modificare la versione di iiab-pt-pass-platform-batch-jib con quella corrente.
+
+---
+
+== Passo 4 – Debug e controllo (opzionale)
+
+Per verificare che il file venga letto correttamente o eseguire test manuali, puoi procedere in due modi:
+
+=== 4.1 Entrare nel container manualmente
+
+1. Avviare il container in modalità interattiva con Bash:
+
+----
+docker run -it --entrypoint /bin/bash \
+-v "C:/opt/project/generali/iiab/batch/":/opt \
+--env-file "C:/opt/project/generali/iiab/batch/collectionPT.env" \
+acriabgshprodcommon001.azurecr.io/generali/iiab/iiab-pt-pass-platform-batch-jib:1.17.8-SNAPSHOT
+----
+
+2. Una volta dentro il container, eseguire il batch manualmente:
+
+----
+java -jar app.jar com.acn.iiab.pt.batch.meta04.task.Meta04Task
+----
+
+
+=== 4.2 Debug tramite IntelliJ
+
+Creare una configurazione di debug in IntelliJ collegandosi alla porta `8989` del container.
