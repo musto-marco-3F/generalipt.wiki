@@ -100,7 +100,7 @@ Se preferisci evitare di digitare tutti i comandi Docker, puoi utilizzare lo scr
 Basta eseguire:
 
 ----
-./runBatch.sh <NomeDelTask>
+./local-docker.sh <NomeDelTask>
 ----
 
 Esempio:
