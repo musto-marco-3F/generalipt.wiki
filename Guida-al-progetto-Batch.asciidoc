@@ -94,19 +94,3 @@ java -jar app.jar com.acn.iiab.pt.batch.meta04.task.Meta04Task
 
 Creare una configurazione di debug in IntelliJ collegandosi alla porta `8989` del container.
 
-== Passo 5 – Lanciare il batch tramite script `.sh`
-
-Se preferisci evitare di digitare tutti i comandi Docker, puoi utilizzare lo script `.sh` che hai creato.  
-Basta eseguire:
-
-----
-./local-docker.sh <NomeDelTask>
-----
-
-Esempio:
-
-----
-./local-docker.sh Meta04Task.java
-----
-
-> ⚠️  Lo script costruisce automaticamente il nome completo della classe batch e avvia il container con le impostazioni corrette.
