@@ -87,6 +87,3 @@
 * user_test_gpt - PgAA_p4rH!
 
 
-> ⚠️ I puntamenti di **PROD,**  **SIT** e **UAT** si recuperano da questo link:  
-> [Azure PostgreSQL Flexible Servers](https://portal.azure.com/#browse/Microsoft.DBforPostgreSQL%2FflexibleServers)
-
