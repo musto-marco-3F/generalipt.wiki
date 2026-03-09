@@ -87,7 +87,7 @@
 * user_test_gpt - PgAA_p4rH!
 
 ### Pipeline di refresh cache PT(Selezionare il branch di riferimento nella select di Environment)
-`[expire-cache](https://dev.azure.com/GeneraliInsuranceInABox/iiab-pt/_build?definitionId=1969)`
+[expire-cache](https://dev.azure.com/GeneraliInsuranceInABox/iiab-pt/_build?definitionId=1969)
 
 
 
