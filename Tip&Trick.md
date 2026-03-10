@@ -55,6 +55,6 @@ Questo campo viene letto dal framework GEL e inviato al Frontend per bloccare, n
 | Codice `NSTATUS` | Comportamento Frontend (GEL) | Significato / Utilizzo |
 | :---: | :--- | :--- |
 | **0** | Visibile ed Editabile | Campo **Opzionale** (L'utente può compilarlo o lasciarlo vuoto). |
-| **1** | Visibile ed Editabile | Campo **Obbligatorio** (L'utente deve compilarlo per poter salvare). |
+| **1** | Visibile, Editabile ed Obbligatorio | Campo **Obbligatorio** (L'utente deve compilarlo per poter salvare). |
 | **2** | Non Visibile (Hidden) | Campo **Nascosto** (Il frontend non renderizza l'elemento nel DOM). |
 | **5** | Sola Lettura (Read-only) | Campo **Bloccato** (Il campo si vede, ma i controlli sono in `disabled`). |
