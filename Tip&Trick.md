@@ -31,4 +31,30 @@
 
 ## PACONFATTRIBUTE
 
-* 
+# Configurazione Permessi: PACONFATTRIBUTE
+
+Di seguito la legenda dei codici utilizzati a database nella tabella `PACONFATTRIBUTE` per gestire la visibilità e l'editabilità della sezione "Special Acceptance Management".
+
+## 👥 EUSERTYPE (Tipologia Utente / Ruolo)
+
+Questo campo identifica il ruolo dell'utente loggato a sistema e determina quali permessi applicare.
+
+| Codice `EUSERTYPE` | Ruolo / Descrizione | Comportamento Atteso sulla Card |
+| :---: | :--- | :--- |
+| **1** | **Direzione (Direction I)** | Visibile ma in **Sola Lettura** (V) |
+| **2** | **Agente (Agent)** | **Non Visibile** e Non Modificabile (NV) |
+| **3** | **Sub Agente (Sub-Agent)** | **Non Visibile** e Non Modificabile (NV) |
+| **4** | **Direzione II (Direction II)** | Visibile e **Modificabile** (V; E) |
+
+---
+
+## ⚙️ NSTATUS (Stato e Permessi del Campo)
+
+Questo campo viene letto dal framework GEL e inviato al Frontend per bloccare, nascondere o sbloccare i singoli campi del form (es. `Binhibcust`, `Einhibreason`, ecc.).
+
+| Codice `NSTATUS` | Comportamento Frontend (GEL) | Significato / Utilizzo |
+| :---: | :--- | :--- |
+| **0** | Visibile ed Editabile | Campo **Opzionale** (L'utente può compilarlo o lasciarlo vuoto). |
+| **1** | Visibile ed Editabile | Campo **Obbligatorio** (L'utente deve compilarlo per poter salvare). |
+| **2** | Non Visibile (Hidden) | Campo **Nascosto** (Il frontend non renderizza l'elemento nel DOM). |
+| **5** | Sola Lettura (Read-only) | Campo **Bloccato** (Il campo si vede, ma i controlli sono in `disabled`). |
