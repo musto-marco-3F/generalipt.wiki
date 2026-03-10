@@ -39,8 +39,8 @@ Di seguito la legenda dei codici utilizzati a database nella tabella `PACONFATTR
 
 Questo campo identifica il ruolo dell'utente loggato a sistema e determina quali permessi applicare.
 
-| Codice `EUSERTYPE` | Ruolo / Descrizione | Comportamento Atteso sulla Card |
-| :---: | :--- | :--- |
+| Codice `EUSERTYPE` | Ruolo / Descrizione
+| :---: | :--- |
 | **1** | **Direzione (Direction I)** |
 | **2** | **Agente (Agent)** |
 | **3** | **Sub Agente (Sub-Agent)** |
