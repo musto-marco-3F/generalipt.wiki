@@ -41,10 +41,10 @@ Questo campo identifica il ruolo dell'utente loggato a sistema e determina quali
 
 | Codice `EUSERTYPE` | Ruolo / Descrizione | Comportamento Atteso sulla Card |
 | :---: | :--- | :--- |
-| **1** | **Direzione (Direction I)** | Visibile ma in **Sola Lettura** (V) |
-| **2** | **Agente (Agent)** | **Non Visibile** e Non Modificabile (NV) |
-| **3** | **Sub Agente (Sub-Agent)** | **Non Visibile** e Non Modificabile (NV) |
-| **4** | **Direzione II (Direction II)** | Visibile e **Modificabile** (V; E) |
+| **1** | **Direzione (Direction I)** |
+| **2** | **Agente (Agent)** |
+| **3** | **Sub Agente (Sub-Agent)** |
+| **4** | **Direzione II (Direction II)** |
 
 ---
 
