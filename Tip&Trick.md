@@ -29,3 +29,4 @@
 * run : clean install
 * profiles : developer-env azureRepo localDocker
 
+## PACONFATTRIBUTE
