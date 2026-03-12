@@ -7,8 +7,8 @@
 | DEV3     | TEST3   | -       |
 
 ### Calendario rilasci
-* Lunedì SIT
-* Martedì UAT 
+* Lunedì UAT
+* Martedì SIT
 
 ***
 
