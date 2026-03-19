@@ -121,3 +121,18 @@ GROUP BY
 	P5.CLABEL 
 ;
 ```
+
+# TRADUZIONI IN INGLESE E ALTRE LINGUE
+
+Per avere le tratuzioni in inglese:
+
+INSERT INTO PPPASSPROINFO (cparametro,cvalore) VALUES ('BOOLFVALUE.TRUE','Yes');
+INSERT INTO PPPASSPROINFO (cparametro,cvalore) VALUES ('BOOLFVALUE.FALSE','No');
+
+ 
+
+Per aggiungere traduzioni in altre lingue, popolare la tabella PPLINGUESTR con parametro:
+
+COBJECTKEY = 'PPValoriFattori.cDescrizione[TRUE]'
+
+COBJECTKEY = 'PPValoriFattori.cDescrizione[FALSE]'
