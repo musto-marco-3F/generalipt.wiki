@@ -74,11 +74,11 @@
 [Pass Insurance](-) | [Pass Insurance](-) |
 
 ### Utenti UAT
-| -------- | ----    |
-| UFOR01     | JQaF4aQ6uanD    | 
-| UFOR133     | qM9fC6ymfpGn   | 
-| UFOR245     | 4DGnM3up5Mps   | 
-| UFOR290 | qnUuFYA4kdGf |
+| -------- | -------- |
+| UFOR01   | JQaF4aQ6uanD | 
+| UFOR133  | qM9fC6ymfpGn | 
+| UFOR245  | 4DGnM3up5Mps | 
+| UFOR290  | qnUuFYA4kdGf |
 
 ### DATABASE UAT
 * URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance
