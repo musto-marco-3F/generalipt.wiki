@@ -20,7 +20,7 @@
 |[CASI TEST](https://github.com/musto-marco-3F/generalipt/wiki/Casi-Test-Dev#dev1)|[CASI TEST](https://github.com/musto-marco-3F/generalipt/wiki/Casi-Test-Dev#dev2)|[CASI TEST](https://github.com/musto-marco-3F/generalipt/wiki/Casi-Test-Dev#dev3)|
 
 ### Utenti Dev
-* user_test_sgue - PgAA_p4rH!
+* user_test_sgue - PgAA_p4rH! (NON PIU' FUNZIONANTE)
 * user_test_gpt - PgAA_p4rH!
 * user_test_conf - PgAA_p4rH!
 * user_test_acn - PgAA_p4rH!
