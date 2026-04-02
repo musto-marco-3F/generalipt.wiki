@@ -58,3 +58,8 @@ Questo campo viene letto dal framework GEL e inviato al Frontend per bloccare, n
 | **1** | Visibile, Editabile ed Obbligatorio | Campo **Obbligatorio** (L'utente deve compilarlo per poter salvare). |
 | **2** | Non Visibile (Hidden) | Campo **Nascosto** (Il frontend non renderizza l'elemento nel DOM). |
 | **5** | Sola Lettura (Read-only) | Campo **Bloccato** (Il campo si vede, ma i controlli sono in `disabled`). |
+
+## Liberare memoria su disco
+
+Cancellare la cache di Docker contenuta in questo path:
+C:\Users\nome.cognome\AppData\Local\Google\Jib\Cache
