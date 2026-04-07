@@ -1,4 +1,4 @@
-= COMANDO PER PULIRE LA CACHE
+== COMANDO PER PULIRE LA CACHE
 
 Passi da fare per pulire la cache su un ambiente:
 
