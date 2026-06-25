@@ -77,10 +77,29 @@
 ### Utenti UAT/SIT
 | Utente | Password |
 | :--- | :--- |
-| **UFOR01** | `JQaF4aQ6uanD` |
-| **UFOR133** | `qM9fC6ymfpGn` |
-| **UFOR245** | `4DGnM3up5Mps` |
-| **UFOR290** | `qnUuFYA4kdGf` |
+| **UFOR01**  | `2quJH6CMyVx6` |
+| **UFOR02**  | `8R6ezJ2n5Fe3` |
+| **UFOR03**  | `8Aa9aNXtfvXM` |
+| **UFOR04**  | `zxNVspeYpd4L` |
+| **UFOR05**  | `kLHyMAg4R9KB` |
+| **UFOR06**  | `nGe9kEKvAD4M` |
+| **UFOR08**  | `G9JcU6qX4uKn` |
+| **UFOR25**  | `QqhqDsdbWk3E` |
+| **UFOR55**  | `8MXTnuWS9nUE` |
+| **UFOR61**  | `A86XekPMJQSz` |
+| **UFOR63**  | `4quz7yEJGjnv` |
+| **UFOR70**  | `d6eT4TRHCQuc` |
+| **UFOR71**  | `3TdXcUFy2KEq` |
+| **UFOR72**  | `r5ZfZ7Ct9qCG` |
+| **UFOR73**  | `SE9W7aBnvHUC` |
+| **UFOR74**  | `Yrjh7DrgN2uA` |
+| **UFOR82**  | `fcHp3XuFwRTN` |
+| **UFOR92**  | `mqQh3JSB6ky7` |
+| **UFOR160** | `7DnyNmwKmDpR` |
+| **UFOR171** | `wMwKM37fhDWU` |
+| **UFOR192** | `WTZyB8Z26zaC` |
+| **UFOR290** | `Q42AT8xMgTeH` |
+
 
 ### DATABASE UAT
 * URL: jdbc:postgresql://psqliabgptuatpass001.postgres.database.azure.com:5432/passinsurance
