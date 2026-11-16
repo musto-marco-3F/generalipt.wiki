@@ -160,10 +160,9 @@ Per l'enumerato modificato devono essere presenti le relative istruzioni SQL, in
 
 ### 2.4 Commit e rilascio
 
-La modifica deve essere committata includendo entrambi i file:
+La modifica deve essere committata con solo il file:
 
 1. `EnumeratiExt.xml`
-2. `12-dml-prj-enums-full.sql`
 
 Lo script SQL viene incluso nello ZIP degli enumerati attraverso il file di assembly:
 
