@@ -82,7 +82,7 @@ Esempio:
 
 **Significato degli elementi principali:**
 
-- `idEnum`: identificativo dell'enumerato. Deve coincidere con quello della definizione originale.
+- `idEnum`: identificativo dell'enumerato. Deve coincidere con quello della definizione originale (select * from pienumenumerato where idenumerato='1050003').
 - `description`: descrizione dell'enumerato.
 - `defaultValue`: valore predefinito dell'enumerato.
 - `overwrite`: indica la modalità di gestione della definizione rispetto a quella originale.
