@@ -164,15 +164,6 @@ La modifica deve essere committata con solo il file:
 
 1. `EnumeratiExt.xml`
 
-Lo script SQL viene incluso nello ZIP degli enumerati attraverso il file di assembly:
-
-```text
-src/assembly/enums.xml
-```
-
-Durante il rilascio, lo ZIP viene distribuito e lo script SQL viene applicato al database.
-
-**Nota:** nella stessa cartella è presente anche `EnumeratiCustomerExt.java`, che rappresenta il formato Java legacy per la definizione degli enumerati. Per le nuove modifiche è necessario utilizzare la definizione XML in `EnumeratiExt.xml`.
 
 ---
 
