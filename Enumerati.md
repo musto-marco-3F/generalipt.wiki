@@ -5,7 +5,7 @@
 
 Ogni enumerato è identificato univocamente dal proprio `idEnum`.
 
-Per individuare il file XML in cui è definito, eseguire una ricerca dalla root del repository.
+Per individuare il file XML in cui è definito, eseguire una ricerca dalla root del repository (es. C:\RGI\Projects\iiab-pt).
 
 **Ricerca per ID dell'enumerato:**
 
